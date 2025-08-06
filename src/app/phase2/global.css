@@ -1,0 +1,37 @@
+.envelope {
+  font-size: 4rem;
+  animation: glow 2s infinite alternate;
+}
+
+.star {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.glow {
+  text-shadow: 0 0 10px #ffb6c1, 0 0 20px #ff69b4;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #ffb6c1;
+  }
+  to {
+    text-shadow: 0 0 20px #ff69b4, 0 0 30px #ff69b4;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌟 Glowing heading text */
+.glow {
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.9);
+}
+
+/* ✨ Glowing input box */
+.glow-input {
+  box-shadow: 0 0 12px rgba(255, 0, 128, 0.4);
+}
+
+/* 💫 Fade-in animation */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-in-out forwards;
+}
+
+/* Optional: soft overlay if needed */
+.bg-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
